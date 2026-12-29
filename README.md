@@ -1,80 +1,121 @@
-# Harpya
+<p align="center">
+  <a href="./releases/latest">
+    <img src="assets/banner.jpeg" alt="Harpya — Hábitos reais, no seu ritmo. Download para Android" width="100%" />
+  </a>
+</p>
 
-Aplicativo Android **offline-first** para construção e manutenção de hábitos, com progressão gamificada, foco em privacidade e sincronização em nuvem.
+<p align="center">
+  <strong>
+    <a href="./releases/latest">Baixar APK</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#telas">Telas</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#a-ayra">A Ayra</a>
+    &nbsp;&middot;&nbsp;
+    <a href="./issues">Reportar / Sugerir</a>
+  </strong>
+</p>
 
-> **Licença:** Software proprietário (código fechado)  
-> **Status:** Beta fechado (Android)  
-> **Download:** [Baixar última versão na aba Releases](./releases/latest)
+<p align="center">
+  Construa hábitos consistentes no Android — sem pressão artificial, no seu ritmo e com a sua rotina protegida.
+</p>
+
+---
+
+## Telas
+
+<p><sub>Capturas oficiais em atualização — espaço pronto para as telas da versão atual.</sub></p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Hoje</strong><br />
+      <sub>Painel diário com a Ayra, ofensiva ativa e check-ins rápidos em um toque.</sub><br /><br />
+      <em>Captura em breve</em>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Jornada</strong><br />
+      <sub>Subida no dossel, desafios mensais e visão clara da sua consistência ao longo dos dias.</sub><br /><br />
+      <em>Captura em breve</em>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Ranking</strong><br />
+      <sub>Disputa saudável nas tabelas semanal e geral, com recompensas em Âmbar.</sub><br /><br />
+      <em>Captura em breve</em>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Perfil &amp; Vestiário</strong><br />
+      <sub>Evolução da Ayra, conquistas e personalização com penas, acessórios, molduras e títulos.</sub><br /><br />
+      <em>Captura em breve</em>
+    </td>
+  </tr>
+</table>
+
+---
+
+## A Ayra
+
+Sua companheira de consistência. A Ayra evolui conforme você mantém seus hábitos vivos — do primeiro dia no ninho até o topo da floresta — e pode ser personalizada no Vestiário.
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%" valign="bottom">
+      <img src="assets/ayra/01-ovo.png" alt="Ayra estágio 1: Ovo" width="120" /><br />
+      <strong>Ovo</strong><br />
+      <sub>Primeiros dias firmes</sub>
+    </td>
+    <td align="center" width="20%" valign="bottom">
+      <img src="assets/ayra/02-filhote.png" alt="Ayra estágio 2: Filhote" width="120" /><br />
+      <strong>Filhote</strong><br />
+      <sub>Rotina ganhando ritmo</sub>
+    </td>
+    <td align="center" width="20%" valign="bottom">
+      <img src="assets/ayra/03-voadora.png" alt="Ayra estágio 3: Voadora" width="120" /><br />
+      <strong>Voadora</strong><br />
+      <sub>Asas acima das copas</sub>
+    </td>
+    <td align="center" width="20%" valign="bottom">
+      <img src="assets/ayra/04-cacadora.png" alt="Ayra estágio 4: Caçadora" width="120" /><br />
+      <strong>Caçadora</strong><br />
+      <sub>Foco em cada missão</sub>
+    </td>
+    <td align="center" width="20%" valign="bottom">
+      <img src="assets/ayra/05-rainha.png" alt="Ayra estágio 5: Rainha do Dossel" width="120" /><br />
+      <strong>Rainha do Dossel</strong><br />
+      <sub>O topo da floresta</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Destaques
+
+- **Rotina no seu ritmo** — Hábitos diários, dias fixos ou metas semanais, com dias de descanso planejados sem punir sua ofensiva.
+- **Uso offline** — Registre seu dia em qualquer lugar, mesmo sem conexão; quando estiver online, seu progresso continua protegido.
+- **Âncora SOS** — Espaço reservado para lidar com impulsos com respiração guiada e registro de gatilhos, longe das distrações do dia.
+- **Recompensas em Âmbar** — Ganhe Âmbar mantendo constância e concluindo desafios para desbloquear visuais, molduras e títulos no Vestiário.
+- **Privacidade real** — Seus hábitos e registros da Âncora SOS pertencem só a você e nunca ficam expostos em rankings públicos.
+
+---
+
+## Instalação rápida no Android
+
+1. Acesse a [**última versão oficial**](./releases/latest) e baixe o arquivo `.apk`.
+2. Abra o arquivo no celular e autorize a instalação de fontes desconhecidas, se o Android solicitar.
+3. Conclua a instalação, abra o Harpya e comece no seu ritmo.
 
 ---
 
 ## Sobre este repositório
 
-O **Harpya não é um projeto de código aberto**. O código-fonte do aplicativo mobile e do painel administrativo é mantido em repositórios privados.
+O **Harpya** é um software proprietário de código fechado — **não é open-source**. Este repositório público existe apenas para apresentar o aplicativo, distribuir as versões oficiais para Android em [Releases](./releases/latest) e receber relatos ou sugestões em [Issues](./issues).
 
-Este repositório público existe exclusivamente para:
-- distribuir versões oficiais compiladas (`.apk`) via **GitHub Releases**;
-- apresentar o projeto e suas atualizações;
-- receber relatos de problemas e sugestões via **Issues**;
-- hospedar, em breve, o site oficial do aplicativo.
+Para detalhes sobre direitos de uso e propriedade intelectual, consulte o arquivo [LICENSE](./LICENSE).
 
----
-
-## Sobre o aplicativo
-
-O Harpya foi desenhado para ajudar você a manter consistência diária sem depender de conexão para usar e sem expor sua rotina pessoal. Todo o histórico — check-ins, ofensivas, agendas flexíveis e registros sensíveis — roda localmente no aparelho em SQLite, sincronizando apenas o necessário com a nuvem quando há internet.
-
-### Principais recursos
-
-- **Rotina flexível e dias de descanso:** hábitos diários, em dias específicos da semana ou metas semanais, com descanso planejado sem punir sua ofensiva.
-- **Evolução da Ayra:** mascote que evolui em 5 estágios conforme seu XP acumulado (*Ovo → Filhote → Voadora → Caçadora → Rainha do Dossel*), personalizável com penas, acessórios, molduras e títulos desbloqueáveis com **Âmbar**.
-- **Âncora SOS:** espaço reservado para lidar com impulsos por meio de respiração guiada e registro de gatilhos, isolado do restante da interface.
-- **Ranking e desafios:** tabela semanal e geral com proteção anti-farm, desafios mensais, insígnias e revisão semanal de consistência.
-- **Integração nativa no Android:** sincronização opcional com o calendário do aparelho, lembretes locais e bloqueio de acesso ao app.
-- **Atualizações e suporte no app:** aviso nativo de novas versões, códigos de resgate, eventos temporários e envio de feedback direto pelas configurações.
-
----
-
-## Privacidade por arquitetura
-
-Registros pessoais de hábitos e da **Âncora SOS** não aparecem em rankings públicos nem são compartilhados com terceiros. Na camada de nuvem, os dados privados de rotina e progresso permanecem restritos exclusivamente ao titular da conta — sem acesso nem mesmo por contas administrativas.
-
----
-
-## Capturas de tela
-
-> Em atualização junto ao polimento visual da v1.0.
-
-| Hoje | Jornada | Ranking | Perfil |
-| :---: | :---: | :---: | :---: |
-| *(em breve)* | *(em breve)* | *(em breve)* | *(em breve)* |
-
----
-
-## Como instalar (Android)
-
-1. Acesse a [última release oficial](./releases/latest) e baixe o arquivo `harpya-vX.Y.Z.apk`.
-2. Abra o arquivo no celular e autorize a instalação de fontes desconhecidas para o navegador ou gerenciador de arquivos.
-3. Faça login com sua conta Google para ativar o backup em nuvem e o ranking.
-
----
-
-## Stack (visão geral)
-
-- **Mobile (Android):** React Native, Expo, TypeScript e SQLite local (Drizzle ORM), com testes automatizados e fluxos E2E.
-- **Backend & Nuvem:** Firebase Authentication (Google Sign-In) e Cloud Firestore com validação estrita por Security Rules.
-- **Operação:** painel administrativo web interno para gestão de releases, configuração remota, moderação e auditoria.
-
----
-
-## Feedback e suporte
-
-Encontrou algum bug ou tem uma ideia de melhoria? Envie diretamente pelo aplicativo em **Configurações → Reportar problema / Sugerir ideia** ou abra uma [Issue](./issues) neste repositório.
-
----
-
-## Propriedade intelectual e licença
-
-Copyright © 2026 Harpya. **Todos os direitos reservados.**
-
-Este é um software proprietário de código fechado. Não é permitida a cópia, modificação, engenharia reversa, redistribuição do APK fora dos canais oficiais ou uso comercial da marca, dos assets visuais ou de qualquer parte do aplicativo sem autorização prévia por escrito.
+<p align="center">
+  <img src="assets/ayra/icon.png" alt="Ícone oficial do Harpya" width="44" /><br />
+  <sub>Copyright © 2026 Harpya. Todos os direitos reservados.</sub>
+</p>

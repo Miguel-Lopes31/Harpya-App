@@ -1,18 +1,18 @@
 <p align="center">
-  <a href="./releases/latest">
+  <a href="https://github.com/Miguel-Lopes31/Harpya-App/releases/latest">
     <img src="assets/banner.jpeg" alt="Harpya — Hábitos reais, no seu ritmo. Download para Android" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <strong>
-    <a href="./releases/latest">Baixar APK</a>
+    <a href="https://github.com/Miguel-Lopes31/Harpya-App/releases/latest">Baixar APK</a>
     &nbsp;&middot;&nbsp;
     <a href="#telas">Telas</a>
     &nbsp;&middot;&nbsp;
     <a href="#a-ayra">A Ayra</a>
     &nbsp;&middot;&nbsp;
-    <a href="./issues">Reportar / Sugerir</a>
+    <a href="https://github.com/Miguel-Lopes31/Harpya-App/issues">Reportar / Sugerir</a>
   </strong>
 </p>
 
@@ -103,7 +103,7 @@ Sua companheira de consistência. A Ayra evolui conforme você mantém seus háb
 
 ## Instalação rápida no Android
 
-1. Acesse a [**última versão oficial**](./releases/latest) e baixe o arquivo `.apk`.
+1. Acesse a [**última versão oficial**](https://github.com/Miguel-Lopes31/Harpya-App/releases/latest) e baixe o arquivo `.apk`.
 2. Abra o arquivo no celular e autorize a instalação de fontes desconhecidas, se o Android solicitar.
 3. Conclua a instalação, abra o Harpya e comece no seu ritmo.
 
@@ -111,7 +111,7 @@ Sua companheira de consistência. A Ayra evolui conforme você mantém seus háb
 
 ## Sobre este repositório
 
-O **Harpya** é um software proprietário de código fechado — **não é open-source**. Este repositório público existe apenas para apresentar o aplicativo, distribuir as versões oficiais para Android em [Releases](./releases/latest) e receber relatos ou sugestões em [Issues](./issues).
+O **Harpya** é um software proprietário de código fechado — **não é open-source**. Este repositório público existe apenas para apresentar o aplicativo, distribuir as versões oficiais para Android em [Releases](https://github.com/Miguel-Lopes31/Harpya-App/releases/latest) e receber relatos ou sugestões em [Issues](https://github.com/Miguel-Lopes31/Harpya-App/issues).
 
 Para detalhes sobre direitos de uso e propriedade intelectual, consulte o arquivo [LICENSE](./LICENSE).
 
